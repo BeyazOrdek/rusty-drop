@@ -11,15 +11,15 @@ use qrcode::{Color, QrCode};
 
 use crate::server::{self, DropServer, ServerEvent, SharedFile};
 
-const BG_WINDOW: Color32 = Color32::from_rgb(18, 20, 26);
-const BG_BAR: Color32 = Color32::from_rgb(24, 27, 34);
-const BG_CARD: Color32 = Color32::from_rgb(28, 31, 40);
-const BG_CHIP: Color32 = Color32::from_rgb(42, 46, 58);
-const BORDER_SUBTLE: Color32 = Color32::from_rgb(52, 57, 72);
-const TEXT_PRIMARY: Color32 = Color32::from_rgb(243, 244, 246);
-const TEXT_SECONDARY: Color32 = Color32::from_rgb(165, 171, 184);
-const ACCENT: Color32 = Color32::from_rgb(45, 212, 191);
-const SUCCESS: Color32 = Color32::from_rgb(86, 211, 100);
+const BG_WINDOW: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_BAR: Color32 = Color32::from_rgb(17, 18, 20);
+const BG_CARD: Color32 = Color32::from_rgb(23, 24, 28);
+const BG_CHIP: Color32 = Color32::from_rgb(32, 34, 40);
+const BORDER_SUBTLE: Color32 = Color32::from_rgb(38, 40, 46);
+const TEXT_PRIMARY: Color32 = Color32::from_rgb(236, 238, 242);
+const TEXT_SECONDARY: Color32 = Color32::from_rgb(138, 143, 152);
+const ACCENT: Color32 = Color32::from_rgb(236, 238, 242);
+const SUCCESS: Color32 = Color32::from_rgb(74, 222, 128);
 const DANGER: Color32 = Color32::from_rgb(248, 113, 113);
 
 struct ReceivedFile {
